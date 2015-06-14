@@ -1,12 +1,12 @@
-    Open bigdump.php in a text editor, adjust the database configuration and dump file encoding.
-    Drop the old tables on the target database if your dump doesn’t contain “DROP TABLE” (use phpMyAdmin).
-    Create the working directory (e.g. dump) on your web server
-    Upload bigdump.php and the dump files (*.sql or *.gz) via FTP to the working directory (take care of TEXT mode upload for bigdump.php and dump.sql but BINARY mode for dump.gz if uploading from MS Windows).
-    Run the bigdump.php from your web browser via URL like http://www.yourdomain.com/dump/bigdump.php.
-    Now you can select the file to be imported from the listing of your working directory. Click “Start import” to start.
-    BigDump will start every next import session automatically if JavaScript is enabled in your browser.
-    Relax and wait for the script to finish. Do NOT close the browser window!
-    IMPORTANT: Remove bigdump.php and your dump files from your web server.
+* Open bigdump.php in a text editor, adjust the database configuration and dump file encoding.
+* Drop the old tables on the target database if your dump doesn’t contain “DROP TABLE” (use phpMyAdmin).
+* Create the working directory (e.g. dump) on your web server
+* Upload bigdump.php and the dump files (*.sql or *.gz) via FTP to the working directory (take care of TEXT mode upload for bigdump.php and dump.sql but BINARY mode for dump.gz if uploading from MS Windows).
+* Run the bigdump.php from your web browser via URL like http://www.yourdomain.com/dump/bigdump.php.
+* Now you can select the file to be imported from the listing of your working directory. Click “Start import” to start.
+* BigDump will start every next import session automatically if JavaScript is enabled in your browser.
+* Relax and wait for the script to finish. Do NOT close the browser window!
+* IMPORTANT: Remove bigdump.php and your dump files from your web server.
 
 Advanced notes
 
